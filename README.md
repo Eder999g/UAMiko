@@ -1,4 +1,4 @@
-# UAMiko v1.0.0 — Orquestador de Configuración de Red Multifabricante
+# UAMiko v1.0.0 — Aplicación de Configuración de Red Multifabricante
 
 Aplicación de escritorio para Windows diseñada para el aprovisionamiento concurrente, respaldo y restauración de enrutadores **Cisco IOS** y **Juniper JunOS** mediante SSH. Desarrollada como proyecto tecnológico en la Licenciatura en Ingeniería en Computación (**UAM-Azcapotzalco**).
 
@@ -22,4 +22,4 @@ Aplicación de escritorio para Windows diseñada para el aprovisionamiento concu
 
 ## Disponibilidad del código fuente
 
-De acuerdo con los lineamientos de entrega del proyecto tecnológico, el paquete íntegro con el código fuente de **UAMiko v1.0.0** fue entregado formalmente a la **División de Ciencias Básicas e Ingeniería (DCBI)** y a la **Coordinación de Estudios de la Licenciatura en Ingeniería en Computación** de la **Universidad Autónoma Metropolitana, Unidad Azcapotzalco**.
+De acuerdo con los lineamientos de entrega del proyecto tecnológico, el paquete íntegro con el código fuente de **UAMiko v1.0.0** fue entregado formalmente a la **División de Ciencias Básicas e Ingeniería (CBI)** y a la **Coordinación de Estudios de la Licenciatura en Ingeniería en Computación** de la **Universidad Autónoma Metropolitana, Unidad Azcapotzalco**.
