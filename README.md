@@ -18,7 +18,7 @@ Aplicación de escritorio para Windows diseñada para el aprovisionamiento concu
 
 > **Notas de operación:**
 > * Para ejecutar **UAMiko v1.0.0** se recomienda un procesador de 2.0 GHz o superior y al menos 4 GB de RAM en Windows 10/11 (64 bits).
-> * Al tratarse de un ejecutable empaquetado sin firma digital comercial, Windows Defender puede mostrar una advertencia preventiva al abrirlo por primera vez; basta con autorizar su ejecución en *Más información $\rightarrow$ Ejecutar de todas formas*.
+> * Al tratarse de un ejecutable empaquetado sin firma digital comercial, Windows Defender puede mostrar una advertencia preventiva al abrirlo por primera vez; basta con autorizar su ejecución en *Más información -> Ejecutar de todas formas*.
 
 ## Disponibilidad del código fuente
 
