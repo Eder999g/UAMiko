@@ -7,7 +7,7 @@
 
 Aplicación de escritorio para Windows diseñada para el aprovisionamiento concurrente, respaldo filtrado y restauración segura de equipos **Cisco IOS**, **Juniper JunOS**, **MikroTik CHR**, **VyOS** y **FortiGate** mediante SSH.
 
-Nacida como proyecto tecnológico en la Licenciatura en Ingeniería en Computación de la **UAM-Azcapotzalco** (`v1.0.0`) y ampliada posteriormente a cinco fabricantes en **`v1.2.0`**, **UAMiko** encapsula el cálculo VLSM, las plantillas Jinja2 y la ejecución en paralelo (Nornir + Netmiko) dentro de una interfaz gráfica en PyQt6.
+Nacida como proyecto tecnológico en la Licenciatura en Ingeniería en Computación de la **UAM-Azcapotzalco** y ampliada posteriormente a cinco fabricantes en **`v1.2.0`**, **UAMiko** encapsula el cálculo VLSM, las plantillas Jinja2 y la ejecución en paralelo (Nornir + Netmiko) dentro de una interfaz gráfica en PyQt6.
 
 ---
 
