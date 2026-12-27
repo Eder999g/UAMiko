@@ -115,4 +115,4 @@ Si reportas un fallo, ayuda muchísimo incluir en tu mensaje:
 
 ## Disponibilidad del código fuente
 
-De acuerdo con los lineamientos de entrega del proyecto tecnológico, el paquete íntegro con el código fuente de **UAMiko v1.0.0** fue entregado formalmente a la **División de Ciencias Básicas e Ingeniería (CBI)** y a la **Coordinación de Estudios de la Licenciatura en Ingeniería en Computación** de la **Universidad Autónoma Metropolitana, Unidad Azcapotzalco**.
+De acuerdo con los lineamientos de entrega del proyecto tecnológico, el paquete íntegro con el código fuente de **UAMiko v1.2.0** fue entregado solamente y formalmente a la **División de Ciencias Básicas e Ingeniería (CBI)** y a la **Coordinación de Estudios de la Licenciatura en Ingeniería en Computación** de la **Universidad Autónoma Metropolitana, Unidad Azcapotzalco**.
