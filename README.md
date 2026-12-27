@@ -69,7 +69,7 @@ En **`v1.2.0`**, el **Modo Golden** se encuentra en una **fase muy experimental*
 2. Extrae **todo el contenido** del `.zip` en una carpeta local con permisos de escritura (por ejemplo, `C:\UAMiko\`).
 3. Ejecuta **`UAMiko.exe`** manteniendo el ejecutable dentro de su carpeta para conservar las rutas relativas (`gui/`, `plantillas/`, `inventario/` y `backups/`).
 
-### Versión histórica: `UAMiko v1.0.0` *(entrega original)*
+### Versión histórica: `UAMiko v1.0.0` *(Oldest)*
 La versión **`UAMiko_v1.0.0.zip`** (soporte para Cisco IOS y Juniper JunOS) permanece disponible en [**Releases**](../../releases) como respaldo histórico de la entrega inicial del proyecto tecnológico.
 
 > **Notas de operación y requisitos:**
