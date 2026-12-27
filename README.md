@@ -102,14 +102,21 @@ Estos puntos permanecen abiertos en **`v1.2.0`** y forman parte de las mejoras p
 
 ## Comentarios, reportes de errores y mejoras
 
-Este proyecto sigue creciendo con cada prueba real. Si encontraste algún error, tienes una sugerencia, quieres compartir cómo te funcionó en tu laboratorio o proponer alguna mejora para futuras versiones de **UAMiko**, escríbeme con toda confianza a:
+Este proyecto nació en el salón de clases y sigue creciendo con cada prueba real. Si encontraste algún error, tienes alguna sugerencia, quieres compartir cómo te funcionó en tu laboratorio o proponer alguna mejora para futuras versiones de **UAMiko**, escríbeme con toda confianza a:
 
 **Correo de contacto:** `eder999g@gmail.com`
 
 Si reportas un fallo, ayuda muchísimo incluir en tu mensaje:
+
 * Versión de UAMiko (`v1.0.0` o `v1.2.0`).
 * Plataforma y versión de SO del equipo (ej. Cisco IOS 12.4, FortiOS 6.2.3, RouterOS 6.39).
 * Pasos para reproducir el problema o captura del mensaje en la consola integrada.
+
+**Este es un proyecto meramente institucional: el código fuente no es el mejor del mundo y puede tener muchos fallos por pulir, pero se hizo con mucho orgullo esperando que pueda llegar a ser útil a más de uno.**
+
+---
+
+> **"Cree en ti y en lo que eres capaz de construir; todo gran proyecto empieza con un primer intento."**
 
 ---
 
